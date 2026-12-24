@@ -1,0 +1,9 @@
+$ git clone pack5 /tmp/clone-nftokenburn
+$ cd /tmp/clone-nftokenburn && git rev-parse HEAD
+c1ba971e7dc2dec23ecd53a9f124be1273496e92
+$ python3 evidence/2026-12-25-nftokenburn/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 47/47 cases passed
+digest: 2bb56dcb15c4332df57976a5f4c7055af75ae780a5bc5ede9097de08f43362d2
+$ sha256sum -c MANIFEST.sha256 (working tree, after archiving this transcript and regenerating the manifest)
+CLEAN CLONE PASS
