@@ -1,0 +1,244 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type26_delegatable_required_optional",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_v1_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "no_extra_feature_gate_beyond_v1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_always_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_flag_burnable_bit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "token_id_issuer_offset4",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "lt_nftoken_page_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "lt_nftoken_offer_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "max_deletable_offer_entries_500",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_defaults_to_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_field_used_for_lookup",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_token_not_found_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_burns_nonburnable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_burnable_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_nonburnable_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_burnable_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_third_party_burnable_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_minter_absent_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_account_missing_skips_minter_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_existence_before_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_flag_before_minter_authorization",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_v12_off_501_offers_too_big",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_v12_off_500_offers_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_v12_off_cumulative_buys_plus_sells",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_v12_on_many_offers_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "find_token_no_candidate_page_none",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "find_token_candidate_page_without_token_none",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_no_page_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_not_in_page_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_nonempty_page_no_owner_count_change",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_nonempty_merge_prev_owner_count_minus1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_nonempty_merge_both_owner_count_minus2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_empty_page_erased_owner_count_minus1",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_empty_last_page_fixlinks_copies_prev",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_token_empty_merge_neighbours_owner_count_minus2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_burned_count_from_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_burned_count_increment_existing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issuer_account_missing_no_increment",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_v12_on_sell_priority_cap500",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_v12_on_sell300_buy400_deletes500_total",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_v12_on_sell500_no_buy_deletion",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_v12_off_deletes_all_offers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_offer_owner_count_and_directories",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_offer_wrong_type_false",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "remove_offers_limit_zero_deletes_none",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "2bb56dcb15c4332df57976a5f4c7055af75ae780a5bc5ede9097de08f43362d2",
+  "overall_pass": true,
+  "passed": 47,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 47
+}
